@@ -1,0 +1,11 @@
+# 通用依赖（Python 3.10+，langchain 版本）
+langchain>=1.2.15
+langchain-core>=1.2.26
+langchain-openai>=1.1.12
+certifi>=2026.2.25
+pydantic>=2.0.0
+numpy>=1.24.0
+
+# Deep Agents 版本额外依赖（需要 Python 3.11+）
+# 安装方式：pip install deepagents
+# deepagents>=0.5.0
